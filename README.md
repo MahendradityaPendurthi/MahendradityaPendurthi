@@ -1,10 +1,7 @@
 - 👋 Hi, I’m @MahendradityaPendurthi
-- 👀 I’m interested in IOT
-- 🌱 I’m currently learning 
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m interested in IOT and AI&ML projects
+- 🌱 I’m currently learning new technologies
 - 📫 How to reach me email: mahendraditya.pen@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 
 <!---
 MahendradityaPendurthi/MahendradityaPendurthi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
