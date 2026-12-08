@@ -58,7 +58,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MahendradityaPendurthi&theme=tokyonight" alt="Top languages" width="49%"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MahendradityaPendurthi&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution graph" width="98%"/>
+  <img src="https://ghchart.rshah.org/4f9dff/MahendradityaPendurthi" alt="Contribution graph" width="98%"/>
 </p>
 
 ---
