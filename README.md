@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mahendraditya-portfolio.vercel.app"><img src="assets/header.svg" width="100%" alt="Mahendraditya Pendurthi — AI Engineer Intern · AI / ML · IoT · Full-Stack"/></a>
+  <a href="https://mahendraditya-portfolio.vercel.app"><img src="assets/header.svg" width="100%" alt="Mahendraditya Pendurthi — AI / ML · IoT · Full-Stack · B.Tech CSE (AIML &amp; IoT), VNR VJIET"/></a>
 </p>
 
 <p align="center"><img src="assets/section-about-me.svg" width="100%" alt="About me"/></p>
