@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/section-about-me.svg" width="100%" alt="About me"/></p>
 
-<p align="center"><img src="assets/about.svg" width="100%" alt="About me: B.Tech CSE (AIML & IoT) at VNR VJIET; AI Engineer at Piersoft Technologies; previously AI Engineer at Amenity Forge and Tech Lead at Viswam.AI; published AI Based Aerial Systems for Wildfire Detection and Monitoring (SAGE); winner of CMR NextGenHack 2025 and VNR Build and Break 2026"/></p>
+<p align="center"><img src="assets/about.svg" width="100%" alt="About me: B.Tech CSE (AIML & IoT) at VNR VJIET, CGPA 8.73/10 (about 3.49/4.0); AI Engineer at Piersoft Technologies; previously AI Engineer at Amenity Forge and Tech Lead at Viswam.AI; published AI Based Aerial Systems for Wildfire Detection and Monitoring (SAGE); winner of CMR NextGenHack 2025 and VNR Build and Break 2026"/></p>
 
 <p align="center"><img src="assets/section-tech-stack.svg" width="100%" alt="Tech stack"/></p>
 
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stack-tools.svg" width="49%" alt="tools"/>
+  <img src="assets/stack-tools.svg" width="49%" alt="Tools: Git, GitHub, VS Code, Cursor, Claude, Postman, Code::Blocks, Microsoft Office, AutoCAD"/>
 </p>
 
 <p align="center"><img src="assets/section-github-activity.svg" width="100%" alt="GitHub activity"/></p>
